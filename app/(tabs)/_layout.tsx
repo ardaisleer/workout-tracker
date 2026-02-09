@@ -1,35 +1,142 @@
-import { Tabs } from 'expo-router';
-import React from 'react';
-
-import { HapticTab } from '@/components/haptic-tab';
-import { IconSymbol } from '@/components/ui/icon-symbol';
-import { Colors } from '@/constants/theme';
-import { useColorScheme } from '@/hooks/use-color-scheme';
+import { usePreferences } from "@/context/PreferencesContext";
+import { Ionicons } from "@expo/vector-icons";
+import { Tabs } from "expo-router";
+import {
+  StyleSheet,
+  Text,
+  TouchableOpacity,
+  View,
+} from "react-native";
 
 export default function TabLayout() {
-  const colorScheme = useColorScheme();
+  const {
+    t,
+    colors,
+    theme,
+    language,
+    toggleTheme,
+    toggleLanguage,
+  } = usePreferences();
 
   return (
     <Tabs
       screenOptions={{
-        tabBarActiveTintColor: Colors[colorScheme ?? 'light'].tint,
-        headerShown: false,
-        tabBarButton: HapticTab,
-      }}>
+        tabBarActiveTintColor: colors.primary,
+        tabBarInactiveTintColor: colors.textSecondary,
+        tabBarStyle: {
+          backgroundColor: colors.surface,
+          borderTopColor: colors.border,
+          borderTopWidth: 1,
+          height: 60,
+          paddingBottom: 8,
+          paddingTop: 8,
+        },
+        tabBarLabelStyle: {
+          fontSize: 12,
+          fontWeight: "600",
+        },
+        headerStyle: {
+          backgroundColor: colors.surface,
+        },
+        headerTintColor: colors.text,
+        headerTitleStyle: {
+          fontWeight: "bold",
+        },
+        headerRight: () => (
+          <View style={styles.headerButtons}>
+            <TouchableOpacity
+              style={[
+                styles.headerButton,
+                { backgroundColor: colors.surfaceVariant },
+              ]}
+              onPress={toggleLanguage}
+            >
+              <Text
+                style={[
+                  styles.headerButtonText,
+                  { color: colors.text },
+                ]}
+              >
+                {language.toUpperCase()}
+              </Text>
+            </TouchableOpacity>
+
+            <TouchableOpacity
+              style={[
+                styles.headerButton,
+                { backgroundColor: colors.surfaceVariant },
+              ]}
+              onPress={toggleTheme}
+            >
+              <Ionicons
+                name={theme === "dark" ? "sunny" : "moon"}
+                size={20}
+                color={colors.text}
+              />
+            </TouchableOpacity>
+          </View>
+        ),
+      }}
+    >
       <Tabs.Screen
         name="index"
         options={{
-          title: 'Home',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
+          title: t.calendar,
+          headerShown: true,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons
+              name="calendar"
+              size={size}
+              color={color}
+            />
+          ),
         }}
       />
       <Tabs.Screen
-        name="explore"
+        name="workouts"
         options={{
-          title: 'Explore',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+          title: t.workouts,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons
+              name="barbell"
+              size={size}
+              color={color}
+            />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="profile"
+        options={{
+          title: t.profile,
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons
+              name="person"
+              size={size}
+              color={color}
+            />
+          ),
         }}
       />
     </Tabs>
   );
 }
+
+const styles = StyleSheet.create({
+  headerButtons: {
+    flexDirection: "row",
+    marginRight: 16,
+    gap: 12,
+  },
+  headerButton: {
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  headerButtonText: {
+    fontSize: 12,
+    fontWeight: "bold",
+  },
+});

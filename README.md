@@ -1,50 +1,44 @@
-# Welcome to your Expo app 👋
+# 🏋️‍♂️ Workout Tracker App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern, user-friendly workout tracking application built with React Native and Expo. Designed to help users plan workouts, track progress, and analyze body statistics.
 
-## Get started
+## 📱 Features
 
-1. Install dependencies
+- **📅 Workout Calendar:** Weekly planning and workout history viewing.
+- **📊 Statistics:** Detailed body analysis, BMI calculation, and progress tracking.
+- **🌍 Multi-Language Support:** Full support for English and Turkish languages.
+- **🌙 Dark/Light Mode:** Dynamic theme support for a comfortable user experience.
+- **📝 Customizable Templates:** Create, save, and reuse your own workout routines.
 
-   ```bash
-   npm install
-   ```
+## 🛠️ Tech Stack
 
-2. Start the app
+- **Framework:** React Native (Expo)
+- **Language:** TypeScript
+- **Navigation:** Expo Router
+- **Storage:** AsyncStorage (Local Data Persistence)
+- **State Management:** React Context API
 
-   ```bash
-   npx expo start
-   ```
+## 🚀 Installation
 
-In the output, you'll find options to open the app in a
+To run this project locally:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+1.  Clone the repository:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+    ```bash
+    git clone [https://github.com/ardaisleer/workout-tracker.git](https://github.com/ardaisleer/workout-tracker.git)
+    ```
 
-## Get a fresh project
+2.  Install dependencies:
 
-When you're ready, run:
+    ```bash
+    npm install
+    ```
 
-```bash
-npm run reset-project
-```
+3.  Start the application:
+    ```bash
+    npx expo start
+    ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Made with ❤️ by [Arda İşler](https://github.com/ardaisleer)

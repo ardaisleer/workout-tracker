@@ -1,0 +1,391 @@
+export interface Exercise {
+  id: string;
+  name: string;
+  category: string;
+  icon: string;
+  isBodyweight: boolean;
+  isCardio?: boolean; // Kardiyo egzersizi mi?
+}
+
+export const EXERCISE_CATEGORIES = {
+  CHEST: "Chest",
+  BACK: "Back",
+  LEGS: "Legs",
+  SHOULDERS: "Shoulders",
+  ARMS: "Arms",
+  CARDIO: "Cardio",
+  CORE: "Core",
+};
+
+export const EXERCISES: Exercise[] = [
+  // CHEST (Göğüs)
+  {
+    id: "1",
+    name: "Bench Press",
+    category: "Chest",
+    icon: "fitness",
+    isBodyweight: false,
+  },
+  {
+    id: "2",
+    name: "Incline Bench Press",
+    category: "Chest",
+    icon: "fitness",
+    isBodyweight: false,
+  },
+  {
+    id: "3",
+    name: "Decline Bench Press",
+    category: "Chest",
+    icon: "fitness",
+    isBodyweight: false,
+  },
+  {
+    id: "4",
+    name: "Dumbbell Fly",
+    category: "Chest",
+    icon: "fitness",
+    isBodyweight: false,
+  },
+  {
+    id: "5",
+    name: "Cable Crossover",
+    category: "Chest",
+    icon: "fitness",
+    isBodyweight: false,
+  },
+  {
+    id: "6",
+    name: "Push Up",
+    category: "Chest",
+    icon: "fitness",
+    isBodyweight: true,
+  },
+  {
+    id: "7",
+    name: "Dips",
+    category: "Chest",
+    icon: "fitness",
+    isBodyweight: true,
+  },
+
+  // BACK (Sırt)
+  {
+    id: "8",
+    name: "Deadlift",
+    category: "Back",
+    icon: "barbell",
+    isBodyweight: false,
+  },
+  {
+    id: "9",
+    name: "Pull Up",
+    category: "Back",
+    icon: "barbell",
+    isBodyweight: true,
+  },
+  {
+    id: "10",
+    name: "Bent Over Row",
+    category: "Back",
+    icon: "barbell",
+    isBodyweight: false,
+  },
+  {
+    id: "11",
+    name: "Lat Pulldown",
+    category: "Back",
+    icon: "barbell",
+    isBodyweight: false,
+  },
+  {
+    id: "12",
+    name: "T-Bar Row",
+    category: "Back",
+    icon: "barbell",
+    isBodyweight: false,
+  },
+  {
+    id: "13",
+    name: "Seated Cable Row",
+    category: "Back",
+    icon: "barbell",
+    isBodyweight: false,
+  },
+  {
+    id: "14",
+    name: "Face Pull",
+    category: "Back",
+    icon: "barbell",
+    isBodyweight: false,
+  },
+
+  // LEGS (Bacak)
+  {
+    id: "15",
+    name: "Squat",
+    category: "Legs",
+    icon: "body",
+    isBodyweight: false,
+  },
+  {
+    id: "16",
+    name: "Leg Press",
+    category: "Legs",
+    icon: "body",
+    isBodyweight: false,
+  },
+  {
+    id: "17",
+    name: "Romanian Deadlift",
+    category: "Legs",
+    icon: "body",
+    isBodyweight: false,
+  },
+  {
+    id: "18",
+    name: "Leg Extension",
+    category: "Legs",
+    icon: "body",
+    isBodyweight: false,
+  },
+  {
+    id: "19",
+    name: "Leg Curl",
+    category: "Legs",
+    icon: "body",
+    isBodyweight: false,
+  },
+  {
+    id: "20",
+    name: "Lunges",
+    category: "Legs",
+    icon: "body",
+    isBodyweight: true,
+  },
+  {
+    id: "21",
+    name: "Bulgarian Split Squat",
+    category: "Legs",
+    icon: "body",
+    isBodyweight: true,
+  },
+  {
+    id: "22",
+    name: "Calf Raise",
+    category: "Legs",
+    icon: "body",
+    isBodyweight: false,
+  },
+
+  // SHOULDERS (Omuz)
+  {
+    id: "23",
+    name: "Shoulder Press",
+    category: "Shoulders",
+    icon: "fitness",
+    isBodyweight: false,
+  },
+  {
+    id: "24",
+    name: "Arnold Press",
+    category: "Shoulders",
+    icon: "fitness",
+    isBodyweight: false,
+  },
+  {
+    id: "25",
+    name: "Lateral Raise",
+    category: "Shoulders",
+    icon: "fitness",
+    isBodyweight: false,
+  },
+  {
+    id: "26",
+    name: "Front Raise",
+    category: "Shoulders",
+    icon: "fitness",
+    isBodyweight: false,
+  },
+  {
+    id: "27",
+    name: "Rear Delt Fly",
+    category: "Shoulders",
+    icon: "fitness",
+    isBodyweight: false,
+  },
+  {
+    id: "28",
+    name: "Upright Row",
+    category: "Shoulders",
+    icon: "fitness",
+    isBodyweight: false,
+  },
+  {
+    id: "29",
+    name: "Shrugs",
+    category: "Shoulders",
+    icon: "fitness",
+    isBodyweight: false,
+  },
+
+  // ARMS (Kol)
+  {
+    id: "30",
+    name: "Barbell Curl",
+    category: "Arms",
+    icon: "barbell",
+    isBodyweight: false,
+  },
+  {
+    id: "31",
+    name: "Dumbbell Curl",
+    category: "Arms",
+    icon: "barbell",
+    isBodyweight: false,
+  },
+  {
+    id: "32",
+    name: "Hammer Curl",
+    category: "Arms",
+    icon: "barbell",
+    isBodyweight: false,
+  },
+  {
+    id: "33",
+    name: "Preacher Curl",
+    category: "Arms",
+    icon: "barbell",
+    isBodyweight: false,
+  },
+  {
+    id: "34",
+    name: "Tricep Pushdown",
+    category: "Arms",
+    icon: "barbell",
+    isBodyweight: false,
+  },
+  {
+    id: "35",
+    name: "Overhead Tricep Extension",
+    category: "Arms",
+    icon: "barbell",
+    isBodyweight: false,
+  },
+  {
+    id: "36",
+    name: "Skull Crusher",
+    category: "Arms",
+    icon: "barbell",
+    isBodyweight: false,
+  },
+  {
+    id: "37",
+    name: "Close Grip Bench Press",
+    category: "Arms",
+    icon: "barbell",
+    isBodyweight: false,
+  },
+
+  // CARDIO (Kardiyo)
+  {
+    id: "38",
+    name: "Treadmill",
+    category: "Cardio",
+    icon: "walk",
+    isBodyweight: true,
+    isCardio: true,
+  },
+  {
+    id: "39",
+    name: "Running",
+    category: "Cardio",
+    icon: "walk",
+    isBodyweight: true,
+    isCardio: true,
+  },
+  {
+    id: "40",
+    name: "Cycling",
+    category: "Cardio",
+    icon: "bicycle",
+    isBodyweight: true,
+    isCardio: true,
+  },
+  {
+    id: "41",
+    name: "Elliptical",
+    category: "Cardio",
+    icon: "walk",
+    isBodyweight: true,
+    isCardio: true,
+  },
+  {
+    id: "42",
+    name: "Rowing Machine",
+    category: "Cardio",
+    icon: "walk",
+    isBodyweight: false,
+    isCardio: true,
+  },
+  {
+    id: "43",
+    name: "Jump Rope",
+    category: "Cardio",
+    icon: "walk",
+    isBodyweight: true,
+    isCardio: true,
+  },
+  {
+    id: "44",
+    name: "Stair Climber",
+    category: "Cardio",
+    icon: "walk",
+    isBodyweight: true,
+    isCardio: true,
+  },
+
+  // CORE (Karın)
+  {
+    id: "45",
+    name: "Plank",
+    category: "Core",
+    icon: "body",
+    isBodyweight: true,
+  },
+  {
+    id: "46",
+    name: "Crunches",
+    category: "Core",
+    icon: "body",
+    isBodyweight: true,
+  },
+  {
+    id: "47",
+    name: "Russian Twist",
+    category: "Core",
+    icon: "body",
+    isBodyweight: true,
+  },
+  {
+    id: "48",
+    name: "Leg Raises",
+    category: "Core",
+    icon: "body",
+    isBodyweight: true,
+  },
+  {
+    id: "49",
+    name: "Mountain Climbers",
+    category: "Core",
+    icon: "body",
+    isBodyweight: true,
+  },
+  {
+    id: "50",
+    name: "Ab Wheel Rollout",
+    category: "Core",
+    icon: "body",
+    isBodyweight: false,
+  },
+];
